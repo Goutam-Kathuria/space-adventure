@@ -1,11 +1,11 @@
 {
-  "framework": "vite",
+  "framework": null,
   "buildCommand": "npm run build",
-  "outputDirectory": "dist",
+  "outputDirectory": ".",
   "rewrites": [
     {
-      "source": "/(.*)",
-      "destination": "/index.html"
+      "source": "/",
+      "destination": "/Echoes-V11.html"
     }
   ]
 }
