@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Echoes of the Cosmos · V10</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><style>/*css*/</style></head>
+<body><svg width="0" height="0" style="position:absolute"><filter id="waterLens" x="0%" y="0%" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".018 .084" numOctaves="2" result="ripples"/><feDisplacementMap id="bend" in="SourceGraphic" in2="ripples" scale="3" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<canvas id="view"></canvas><canvas id="entry" style="opacity:0;pointer-events:none"></canvas>
+<canvas id="phenomena" hidden style="pointer-events:none"></canvas><div id="veil"></div><canvas id="deck"></canvas><canvas id="hud"></canvas>
+<header id="top"><div class="logo"><svg viewBox="0 0 48 48" width="40" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="24" cy="24" r="15"/><ellipse cx="24" cy="24" rx="25" ry="6" transform="rotate(-42 24 24)"/><circle cx="24" cy="24" r="5" fill="currentColor"/><circle cx="37" cy="7" r="2" fill="#ffc07a" stroke="none"/></svg><div><strong>ECHOES</strong><small>OF THE COSMOS</small></div></div>
+<nav><span id="balance"></span><button id="quickWorkshop" data-act="cargo" title="Workshop (I)">Workshop <kbd>I</kbd></button><button id="quickTrade" data-act="trade" title="Merchant network (T)">Trade <kbd>T</kbd></button><button data-act="map" title="Star chart (M)"><svg width="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="5" cy="15" r="2.5"/><circle cx="12" cy="5" r="2.5"/><circle cx="20" cy="17" r="2.5"/><path d="M6 13l5-6m2 0 6 8M8 15l9 2"/></svg>Star chart <kbd>M</kbd></button><button data-act="journal">Archive <kbd>J</kbd></button><button title="Flight menu (Esc)" data-act="settings"><svg width="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></nav></header>
+<div id="echo" hidden><small>BEYOND THE HORIZON &nbsp; / &nbsp; SPECULATIVE FICTION</small><b></b></div><div id="radio"  hidden><small>● &nbsp; SURVEY CONTROL &nbsp; / &nbsp; DR VALE</small><span></span></div>
+<div id="receiver" hidden></div><div id="order" hidden><small></small><b></b><div><button id="guideAction" class="guidePulse"><kbd></kbd></button><span></span></div></div><div id="missionMarker" hidden></div><div id="hazardAlert" hidden></div><div id="openingBars" hidden><div><small>CYGNUS REACH &nbsp; / &nbsp; SOL &nbsp; + 00.000 LY</small><b>Earth</b><span>INTERSTELLAR SURVEY &nbsp; • &nbsp; SKYLARK</span></div><button id="skip">Skip intro &nbsp; ↵</button></div>
+<div id="scout"  hidden></div><div hidden id="incident"><small></small><b></b><span></span><i></i></div><div id="flightStatus" hidden></div>
+<div id="cabinUI" hidden><div class="port"><small>SKYLARK &nbsp; / &nbsp; PRESSURIZED</small><div id="cabinInfo"></div><div id="cabinAir"></div></div>
+<div class="station"><strong id="cabinAction"></strong><div>WASD &nbsp; Walk &nbsp; · &nbsp; Drag to look &nbsp; · &nbsp; F &nbsp; Use &nbsp; · &nbsp; H &nbsp; Helm</div></div></div><div id="field" hidden><span id="fieldText"></span><i id="fieldBar"></i></div><div id="hint"></div><div id="notice"></div><section id="panel" hidden></section><div id="tutorialFocus" hidden></div><div id="tutorialTip" role="status" hidden></div>
+<section id="fatal" hidden><div><small>SKYLARK  /  SIGNAL LOST</small><h1 id="reason"></h1><p id="fallout"></p><button class="primary" id="revive">Restore checkpoint  ↵</button></div></section><div id="hatchFX"></div><section id="titleScreen" hidden>
+  <div class="titleCopy">
+    <div class="ed">X &nbsp; / &nbsp; THE SIGNAL</div><div class="titleName">ECHOES</div>
+    <div class="titleSub">OF THE COSMOS</div>
+    <div id="locationLabel"></div>
+    <div class="launchRow"><button id="launch">Begin voyage</button><button id="guideOpen">Flight guide</button></div>
+    <button id="freshTrip" hidden>New voyage</button>
+  </div>
+  <div id="guideModal" hidden>
+    <h2>First flight</h2>
+    <p><b>R</b> scans Earth. <b>J</b> shows orders and your Cosmic Archive. <b>U</b> approaches Earth. Wait for hold, then press <b>U</b> again to land. Drag to look. <b>X</b> brakes.</p>
+    <p><b>F</b> enters the cabin. Walk down the aisle to the rear ramp and press <b>F</b> to exit. Use <b>H</b> in the cabin to return to the helm. <b>K</b> calls Skylark within 600 m, with a 90 s cooldown.</p>
+    <p><b>R</b> pulses the terrain. Calibrate near a trace with <b>R</b>, follow its prompt, hold <b>2</b> to sample and <b>F</b> to seal. Hold <b>H</b> to extract resources. <b>I</b> opens construction.</p>
+    <p>Approach and aim at an incident before holding <b>4</b>. Inside a star or giant, fly through the indicated layer. <b>J</b> shows your expedition log. <b>M</b> opens the chart and route pins.</p>
+    <p><b>W</b> enters a giant or star. <b>Shift</b> boosts and <b>S</b> reverses. <b>Esc</b> opens the flight menu.</p>
+    <button id="backTitle">Back to flight deck</button>
+  </div>
+</section><div id="loading">E C H O E S &nbsp; / &nbsp; Initializing optics</div>
+<script>/*bundle*/</script></body></html>

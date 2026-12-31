@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^6.0.0",
+    "@fontsource/space-grotesk": "^6.0.0",
+    "esbuild": "^0.28.2",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@sparticuz/chromium": "^138.0.2",
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3"
+  },
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "bash verify.sh"
+  },
+  "name": "echoes-the-far-shore"
+}
